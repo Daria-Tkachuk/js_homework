@@ -1,4 +1,4 @@
-const lastNumber=50;
+const lastNumber = 50;
 
 // let initialNumber=10;
 // while (initialNumber<=lastNumber) {

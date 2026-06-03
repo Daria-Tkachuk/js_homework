@@ -1,5 +1,5 @@
-const muximumNumber=100;
-let sum =0;
+const muximumNumber = 100;
+let sum = 0;
 
 // let initialNumber=0;
 // while (initialNumber<=muximumNumber){
@@ -15,9 +15,7 @@ let sum =0;
 // } while (initialNumber<=muximumNumber);
 // console.log(sum);
 
-
 // for (initialNumber=0; initialNumber<=muximumNumber; initialNumber++){
 //  sum=sum+initialNumber;
 // }
 // console.log(sum);
-    
